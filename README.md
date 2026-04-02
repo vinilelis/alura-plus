@@ -1,4 +1,10 @@
 # Alura Plus
+https://alura-plus-psi-ruddy.vercel.app
+<img width="1832" height="957" alt="image" src="https://github.com/user-attachments/assets/e50678c3-0a52-4ca7-b60f-9b99ef4991be" />
+<img width="1834" height="870" alt="image" src="https://github.com/user-attachments/assets/229446c4-d54e-417d-b20f-e34bef5af69c" />
+
+
+
 
 ## Sobre o projeto
 
