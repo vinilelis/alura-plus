@@ -28,4 +28,4 @@ Este projeto foi desenvolvido como parte do processo de formacao em front-end e 
 ## Tecnologias utilizadas
 
 - HTML5
-- CSS3
+- CSS
